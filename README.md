@@ -1,9 +1,9 @@
 # Training Progress
 
-**Name:** Yadlapalli Sai AbhiRam  
+**Name:** Ch Raghavendra Rao
 **Training:** Cognizant Java FSE Skill  
-**SuperSet ID:** 8005130  
-**Email:** saiabhiram102@gmail.com
+**SuperSet ID:** 8004051
+**Email:** ch.raghavendrarao25@gmail.com
 
 ## Week-wise Topics
 

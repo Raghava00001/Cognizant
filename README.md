@@ -30,4 +30,28 @@
 ### Week 3
 - Spring REST using Spring Boot 3
 
-**Completed on:** 
+**Completed on:** 03 July 2026
+
+---
+
+### Week 4
+- Code Quality and Sonarqube
+- Microservices with Spring Boot 3 and Cloud
+
+**Completed on:** 07 July 2026
+
+---
+
+## Week 5
+ - React
+
+**Completed on:** 18 July 2026
+
+---
+## Week 6
+ - GIT
+ - CI/CD
+
+**Completed on:** 24 July 2026
+
+---
